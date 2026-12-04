@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Anyone with the link can read and edit the picker's four collections. Nothing else.
+    match /{col}/{id} {
+      allow read, write: if col in ['tours', 'ranks', 'config', 'plan'];
+    }
+  }
+}

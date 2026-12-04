@@ -1,0 +1,528 @@
+{
+"tours/FUE16": {
+"day": 2,
+"code": "FUE16",
+"name": "Step into Betancuria",
+"price": 38,
+"was": 47,
+"hours": 4.5,
+"note": "Coach to the old island capital in the mountains. A cheap, easy half day.",
+"tag": ""
+},
+"tours/FUE02": {
+"day": 2,
+"code": "FUE02",
+"name": "Spectacular Ajuy Sea Caves & Betancuria",
+"price": 46,
+"was": 57,
+"hours": 4.5,
+"note": "Same as FUE16 plus the Ajuy caves for £8 more. The best value for a half day. The cave path has some uneven steps.",
+"tag": "Best value"
+},
+"tours/FUE04": {
+"day": 2,
+"code": "FUE04",
+"name": "Best of Fuerteventura",
+"price": 65,
+"was": 81,
+"hours": 7.0,
+"note": "The broadest island tour and uses most of the port day. Choose it if you want one tour that covers everything.",
+"tag": ""
+},
+"tours/FUE03": {
+"day": 2,
+"code": "FUE03",
+"name": "Unguided transfer to Corralejo Dunes or town",
+"price": 32,
+"was": 39,
+"hours": 4.5,
+"note": "Transport only, no guide. Good for a beach day. For 2 or more people, a taxi could cost about the same.",
+"tag": ""
+},
+"tours/FUEBK2": {
+"day": 2,
+"code": "FUEBK2",
+"name": "Rural Fuerteventura & local flavours by e-bike",
+"price": 60,
+"was": 70,
+"hours": 5.5,
+"note": "Active, with tastings included. Fair value for a guided ride.",
+"tag": ""
+},
+"tours/FUE12": {
+"day": 2,
+"code": "FUE12",
+"name": "Slingshot adventure",
+"price": 113,
+"was": null,
+"hours": 3.5,
+"note": "Self-drive open 3-wheeler. A thrill option and pricey. Check whether the price is per person or per vehicle.",
+"tag": ""
+},
+"tours/FUE14": {
+"day": 2,
+"code": "FUE14",
+"name": "Adventure on a trike",
+"price": 113,
+"was": null,
+"hours": 3.5,
+"note": "As above, on a trike.",
+"tag": ""
+},
+"tours/FUE15": {
+"day": 2,
+"code": "FUE15",
+"name": "Spyder adventure",
+"price": 113,
+"was": null,
+"hours": 3.5,
+"note": "As above, on a Can-Am Spyder.",
+"tag": ""
+},
+"tours/FUE05": {
+"day": 2,
+"code": "FUE05",
+"name": "4x4 journey through diverse landscapes",
+"price": 115,
+"was": null,
+"hours": 4.0,
+"note": "Off-road jeep tour. Expensive for 4 hours.",
+"tag": ""
+},
+"tours/FUN26": {
+"day": 3,
+"code": "FUN26",
+"name": "Protectours: walking tour of historic landmarks",
+"price": 28,
+"was": 32,
+"hours": 3.5,
+"note": "The cheapest option. Funchal's centre is walkable from the port, so you could also do this yourself.",
+"tag": ""
+},
+"tours/FUN13": {
+"day": 3,
+"code": "FUN13",
+"name": "Sights of Funchal and free time",
+"price": 45,
+"was": null,
+"hours": 4.0,
+"note": "Easy coach overview of the city with time on your own.",
+"tag": ""
+},
+"tours/FUNBK1": {
+"day": 3,
+"code": "FUNBK1",
+"name": "Explore Funchal by bike",
+"price": 48,
+"was": 56,
+"hours": 5.0,
+"note": "Funchal is very hilly, so the e-bike is the better choice.",
+"tag": ""
+},
+"tours/FUNBK2": {
+"day": 3,
+"code": "FUNBK2",
+"name": "Explore Funchal by e-bike",
+"price": 58,
+"was": 68,
+"hours": 5.0,
+"note": "Worth the £10 more than the standard bike on these hills.",
+"tag": ""
+},
+"tours/FUN33": {
+"day": 3,
+"code": "FUN33",
+"name": "Charming villages: Terreiro da Luta to Santana",
+"price": 57,
+"was": null,
+"hours": 4.5,
+"note": "Mountain viewpoint and the thatched A-frame houses of Santana. Good scenery for the price.",
+"tag": ""
+},
+"tours/FUN21": {
+"day": 3,
+"code": "FUN21",
+"name": "Pico dos Barcelos & toboggan ride",
+"price": 60,
+"was": null,
+"hours": 3.5,
+"note": "Includes Madeira's famous wicker-basket toboggan ride down from Monte. A classic.",
+"tag": "Top pick"
+},
+"tours/FUN09": {
+"day": 3,
+"code": "FUN09",
+"name": "Exploring Funchal by 4x4",
+"price": 79,
+"was": null,
+"hours": 4.0,
+"note": "Off-road through the hills above the city.",
+"tag": ""
+},
+"tours/FUN19": {
+"day": 3,
+"code": "FUN19",
+"name": "Cabo Girão, Pico dos Barcelos & Madeiran lunch",
+"price": 97,
+"was": null,
+"hours": 7.0,
+"note": "Full day with the cliff skywalk and lunch included. Fits easily in the long stop.",
+"tag": ""
+},
+"tours/D3-cabo-girao-ribeira-brava": {
+"day": 3,
+"code": "",
+"name": "Panoramic views at Cabo Girão & Ribeira Brava",
+"price": null,
+"was": null,
+"hours": null,
+"note": "Details not pasted yet.",
+"tag": ""
+},
+"tours/ACF07": {
+"day": 5,
+"code": "ACF07",
+"name": "Unguided transfer to Puerto del Carmen",
+"price": 40,
+"was": null,
+"hours": 4.0,
+"note": "Beach-resort transfer only, no guide. A taxi for 2 or more is probably cheaper.",
+"tag": ""
+},
+"tours/ACF15": {
+"day": 5,
+"code": "ACF15",
+"name": "Protectours: Castles & Conquistadors walking tour of Arrecife",
+"price": 42,
+"was": null,
+"hours": 2.5,
+"note": "Poor value. Arrecife is easy to walk on your own from the port.",
+"tag": ""
+},
+"tours/ACFBK2": {
+"day": 5,
+"code": "ACFBK2",
+"name": "Art, volcanoes & Costa Teguise by e-bike",
+"price": 60,
+"was": 70,
+"hours": 4.0,
+"note": "An active option with a fair price.",
+"tag": ""
+},
+"tours/ACF11": {
+"day": 5,
+"code": "ACF11",
+"name": "Tour of Northern Lanzarote",
+"price": 63,
+"was": 78,
+"hours": 4.0,
+"note": "North-coast scenery. The photo suggests it includes the Mirador del Río viewpoint. Good value.",
+"tag": ""
+},
+"tours/ACF23": {
+"day": 5,
+"code": "ACF23",
+"name": "Teguise: hidden treasure village",
+"price": 64,
+"was": null,
+"hours": 4.0,
+"note": "The old capital. Sunday market days are the busiest, but you're there on a Thursday.",
+"tag": ""
+},
+"tours/ACF12": {
+"day": 5,
+"code": "ACF12",
+"name": "Timanfaya National Park & local winery",
+"price": 83,
+"was": null,
+"hours": 4.0,
+"note": "Lanzarote's top sight (the fire mountains) plus La Geria wine country. The pick if you do one tour here.",
+"tag": "Top pick"
+},
+"tours/ACF10": {
+"day": 5,
+"code": "ACF10",
+"name": "Protectours: volcanic hike around Timanfaya",
+"price": 79,
+"was": null,
+"hours": 4.5,
+"note": "Walking in the park's volcanic landscape. More active than ACF12.",
+"tag": ""
+},
+"tours/FMACF113": {
+"day": 5,
+"code": "FMACF113",
+"name": "Family offer 1: Tour of Northern Lanzarote",
+"price": 192,
+"was": null,
+"hours": 4.0,
+"note": "Probably a bundled price for a family group, despite the \"per adult\" label. Check what's included.",
+"tag": ""
+},
+"tours/FMACF114": {
+"day": 5,
+"code": "FMACF114",
+"name": "Family offer 2: Tour of Northern Lanzarote",
+"price": 235,
+"was": null,
+"hours": 4.0,
+"note": "As above, probably for a larger family.",
+"tag": ""
+},
+"tours/LPM23": {
+"day": 6,
+"code": "LPM23",
+"name": "Discover Vegueta with your smartphone",
+"price": 24,
+"was": null,
+"hours": 3.5,
+"note": "A self-guided audio tour. Vegueta, the old town, is a short taxi or bus ride from the port.",
+"tag": ""
+},
+"tours/LPM08T": {
+"day": 6,
+"code": "LPM08T",
+"name": "Unguided transfer to Maspalomas beach",
+"price": 35,
+"was": null,
+"hours": 5.0,
+"note": "Beach transfer only. Maspalomas is about 50 minutes away, so this is reasonable value.",
+"tag": ""
+},
+"tours/LPM19": {
+"day": 6,
+"code": "LPM19",
+"name": "Unveil Tejeda's charm",
+"price": 40,
+"was": 47,
+"hours": 5.0,
+"note": "A mountain village in the island's interior with views towards Roque Nublo. Strong value.",
+"tag": "Best value"
+},
+"tours/LPM07": {
+"day": 6,
+"code": "LPM07",
+"name": "Las Palmas city tour",
+"price": 45,
+"was": 50,
+"hours": 4.0,
+"note": "Easy guided overview of the city.",
+"tag": ""
+},
+"tours/LPM03": {
+"day": 6,
+"code": "LPM03",
+"name": "Mogán, the \"Little Venice\"",
+"price": 46,
+"was": 57,
+"hours": 5.0,
+"note": "A pretty harbour village on the south-west coast. Good for a relaxed day.",
+"tag": ""
+},
+"tours/LPMBK2": {
+"day": 6,
+"code": "LPMBK2",
+"name": "Historic Las Palmas by e-bike",
+"price": 60,
+"was": 70,
+"hours": 4.0,
+"note": "An active city option.",
+"tag": ""
+},
+"tours/LPM13": {
+"day": 6,
+"code": "LPM13",
+"name": "Protectours: Vegueta by electric tuk-tuk",
+"price": 59,
+"was": null,
+"hours": 1.0,
+"note": "Poor value for only 1 hour.",
+"tag": ""
+},
+"tours/LPM17": {
+"day": 6,
+"code": "LPM17",
+"name": "Dolphin watching & coastal catamaran",
+"price": 86,
+"was": null,
+"hours": 5.0,
+"note": "The best sea option. Dolphin sightings are likely but not guaranteed.",
+"tag": ""
+},
+"tours/LPM60": {
+"day": 6,
+"code": "LPM60",
+"name": "Real Club de Golf de Las Palmas",
+"price": 483,
+"was": null,
+"hours": 5.0,
+"note": "For golfers only.",
+"tag": ""
+},
+"tours/SPC16": {
+"day": 7,
+"code": "SPC16",
+"name": "Discover Los Llanos with your smartphone",
+"price": 27,
+"was": 29,
+"hours": 4.0,
+"note": "Self-guided, with transport to the west side of the island. Cheap.",
+"tag": ""
+},
+"tours/SPC13": {
+"day": 7,
+"code": "SPC13",
+"name": "Heritage & panoramic views of La Palma",
+"price": 30,
+"was": 33,
+"hours": 2.5,
+"note": "A short, easy overview. Good value.",
+"tag": ""
+},
+"tours/SPC14": {
+"day": 7,
+"code": "SPC14",
+"name": "San Andrés y Sauces village & island flavours",
+"price": 46,
+"was": 53,
+"hours": 4.0,
+"note": "A pretty northern village, with tastings.",
+"tag": ""
+},
+"tours/SPC05": {
+"day": 7,
+"code": "SPC05",
+"name": "Trolley bus ride & walking experience",
+"price": 49,
+"was": 54,
+"hours": 2.5,
+"note": "Santa Cruz de La Palma is a lovely, walkable town, so you could easily see it on your own.",
+"tag": ""
+},
+"tours/SPC08": {
+"day": 7,
+"code": "SPC08",
+"name": "UNESCO La Galga forest & rum factory",
+"price": 49,
+"was": 61,
+"hours": 4.0,
+"note": "Laurel forest plus a visit to a rum maker.",
+"tag": ""
+},
+"tours/SPC07": {
+"day": 7,
+"code": "SPC07",
+"name": "Lush landscapes & Caldera de Taburiente",
+"price": 51,
+"was": 63,
+"hours": 4.0,
+"note": "The island's headline sight, a huge volcanic crater national park. The pick here.",
+"tag": "Top pick"
+},
+"tours/SPC03": {
+"day": 7,
+"code": "SPC03",
+"name": "Volcano landscapes & wine discovery",
+"price": 54,
+"was": 67,
+"hours": 4.0,
+"note": "The volcanic south with a wine tasting. A good alternative.",
+"tag": ""
+},
+"tours/SPC09": {
+"day": 7,
+"code": "SPC09",
+"name": "Trekking Teneguía volcano",
+"price": 68,
+"was": null,
+"hours": 5.0,
+"note": "A proper hike. Active.",
+"tag": ""
+},
+"tours/SPC10": {
+"day": 7,
+"code": "SPC10",
+"name": "Rainforest trekking, ancient laurel woods",
+"price": 68,
+"was": null,
+"hours": 5.0,
+"note": "A proper hike. Active.",
+"tag": ""
+},
+"tours/D7-los-cancajos": {
+"day": 7,
+"code": "",
+"name": "Unguided transfer to Los Cancajos beach",
+"price": null,
+"was": null,
+"hours": null,
+"note": "Details not pasted yet. The beach is only about 10 minutes away, so a taxi is easy.",
+"tag": ""
+},
+"tours/ACF05": {
+"code": "ACF05",
+"day": 5,
+"hours": 8,
+"name": "The best of Lanzarote in a day",
+"note": "Full day: Timanfaya Fire Mountain and Islote de Hilario geysers, El Golfo green lake photo stop, Bodegas La Geria winery, buffet lunch, Mirador de Haría viewpoint, then César Manrique's Jardín de Cactus. Covers most of Lanzarote's highlights in one go.",
+"price": 108,
+"tag": "",
+"was": 134
+},
+"config/people": {
+"fmax": 2,
+"list": [
+{
+"couple": "A",
+"id": "p1",
+"name": "Ruari"
+},
+{
+"couple": "A",
+"id": "p2",
+"name": "Person 2"
+},
+{
+"couple": "B",
+"id": "p3",
+"name": "Person 3"
+},
+{
+"couple": "B",
+"id": "p4",
+"name": "Person 4"
+}
+]
+},
+"ranks/p1": {
+"done": {
+"2": true,
+"3": true
+},
+"order": {
+"2": [
+"FUE04",
+"FUE02",
+"FUE03",
+"FUE16",
+"FUE05",
+"FUE12",
+"FUE15",
+"FUE14",
+"FUEBK2"
+],
+"3": [
+"FUN19",
+"D3-cabo-girao-ribeira-brava",
+"FUN21",
+"FUN26",
+"FUN13",
+"FUN33",
+"FUNBK2",
+"FUN09",
+"FUNBK1"
+]
+},
+"veto": {}
+}
+}
